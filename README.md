@@ -1,2 +1,0 @@
-# ClaudeCodePrompt
-claude code prompt
